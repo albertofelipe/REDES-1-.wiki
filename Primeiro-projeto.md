@@ -1,5 +1,3 @@
-# Primeiro projeto
-
 ## Antes de iniciar, é preciso saber:
 
 - A rede deverá ter endereços LAN das três classes:
@@ -68,10 +66,21 @@ Agora o mesmo teste em um instante após:
 
 ## Teste de Ping
 
-- Foi observado que todos os testes de ping foram realizados com sucesso, sem perda de pacotes. 
+- Com exceção à rede de classe B, foi observado que todos os testes de ping foram realizados com sucesso, sem perda de pacotes. 
 - Além disso, por estarem na mesma rede, a comunicação ocorreu muito rápida entre os terminais.
 
-![image](https://github.com/albertofelipe/REDES-1-/assets/96255866/a0629011-fa5a-4a47-b5b0-40854acd3b1b)
+Enviando somente 1 (Classe A):
+
+![image](https://github.com/albertofelipe/REDES-1-/assets/96255866/15968e34-c4bb-4eb2-8668-39d8d23d51a1)
+
+Enviando 2 (Classe B):
+
+![image](https://github.com/albertofelipe/REDES-1-/assets/96255866/a23a8e85-5102-41d7-8d1e-72977afe2cba)
+
+
+Enviando 4 (Classe C):
+
+![image](https://github.com/albertofelipe/REDES-1-/assets/96255866/28a41dc4-1b35-42f6-b654-d499bb22f318)
 
 
 
