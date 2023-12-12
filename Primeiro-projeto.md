@@ -35,7 +35,15 @@
 
 - Rede de Classe C - IP de rede 192.168.0.x
 
-#Testes!!!
+### Configuração de Gateways de rede
+
+- Classe A - 120.255.255.254
+
+- Classe B - 172.16.255.254
+
+- Classe C - 192.168.0.254
+
+# Testes!!!
 
 ## Simulação
 
